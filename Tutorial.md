@@ -156,7 +156,7 @@ So, by generating and running this config, we see a result like this:
 λ | └──┤ Test Description.                                                      ├──┘
 ```
 
-Different component types have different parameters. However, all components share a few common parameters. For a list of all component types and their parameters, look [here.]() Of course, you will not always need to use parameters. If that is the case, you can just use the format listed in the [simple example](#Simple-Example) and call it a day.
+Different component types have different parameters. However, all components share a few common parameters. For a list of all component types and their parameters, look [here.](https://git.io/fhh5s) Of course, you will not always need to use parameters. If that is the case, you can just use the format listed in the [simple example](#Simple-Example) and call it a day.
 
 
 

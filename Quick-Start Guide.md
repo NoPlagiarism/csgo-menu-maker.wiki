@@ -31,7 +31,6 @@ Ah, you came to the right place. Follow the [installation guide](https://git.io/
 *You Will Learn*:
 - How to use `csgo-menu-maker` at the command-line in a simple way
 - How to make custom crosshair, viewmodel, etc. presets
-- How to change menu UI keys to your liking
 - How to use `csgo-menu-maker` in game
 
 # I want to learn how to make these for myself and other people, in depth!

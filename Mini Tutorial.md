@@ -1,10 +1,10 @@
-# Intro
+# 1. Intro
 
 So, you've just installed `csgo-menu-maker`. If you haven't, no problem! Follow [these steps](https://git.io/fhh5O). I can wait here, it's fine.
 
-You probably came to this page because you aren't completely familiar with the commands needed to run `csgo-menu-maker`. That's totally fine.
+You probably came to this page because you aren't completely familiar with the commands needed to run `csgo-menu-maker`. If not, head to the [Tutorial](https://git.io/fhh53)
 
-# Starting up
+# 2. Starting up
 
 Create a workspace for yourself. It doesn't have to be anything special. I use an empty folder for most of mine.
 
@@ -16,7 +16,7 @@ Create a new file where your configuration will be stored. You can call it anyth
 
 ![](assets/mini_tutorial/text_doc_2.png)
 
-# Writing the File
+# 3. Writing the File
 
 Open up `test.txt` (or whatever you called it) in your editor of choice. I use [Notepad++](https://notepad-plus-plus.org/) for most of my editing. Right now, though, I will use regular Notepad.
 
@@ -35,7 +35,7 @@ tree:
 
 ![](assets/mini_tutorial/text_doc_5.png)
 
-# Setting up the Command Prompt
+# 4. Setting up the Command Prompt
 
 In order to use the commands that pertain to `csgo-menu-maker`, you will have to use a command prompt window. Here is how you open it.
 
@@ -65,7 +65,7 @@ The window should look like this:
 
 ![](assets/mini_tutorial/cmd_cd_4.png)
 
-# Generating the config
+# 5. Generating the `.cfg` files
 
 At the command prompt, type this command:
 
@@ -91,3 +91,70 @@ If you set up the file correctly, you should see this:
 
 This means that your `.cfg` files have been generated correctly. If you see any kind of error, ensure that you set up the `test.txt` file correctly.
 
+# 6. Installing the config
+Now it's time to install and run the config in your csgo installation.
+
+Take the newly generated `menumaker` folder and drag it to your csgo `cfg` directory.
+
+The `cfg` directory is usually located at `C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\csgo\cfg`.
+
+![](assets/mini_tutorial/install_1.png)
+
+Then, open the CSGO console (<kbd>~</kbd> by default) and type this command:
+
+```
+exec menumaker/main.cfg
+```
+
+![](assets/mini_tutorial/install_2.png)
+
+You should see a menu like this pop up in the console.
+
+![](assets/mini_tutorial/install_3.png)
+
+If that shows up, you've done everything correctly. Press and hold <kbd>Alt</kbd> and use <kbd>Left</kbd> and <kbd>Right</kbd> to toggle the setting.
+
+# 7. More config
+
+So, you're able to toggle the `net_graph` setting. That's sort of cool, I guess. But you probably came here because you wanted to know how to switch crosshairs, huds, and viewmodels. Let's do that.
+
+Let's go back to step 3 for a moment and edit that `test.txt` file (or whatever you called it). Replace its contents with this:
+
+```yaml
+tree:
+    Crosshairs:
+        type: config.crosshairs
+        presets:
+            Default:
+                drawoutline: 0
+                size: 5
+                style: 2
+                thickness: 1
+                fixedgap: -3
+                color:
+                    - 0
+                    - 255
+                    - 0
+            Alternate:
+                inherit: Default
+                color:
+                    - 255
+                    - 0
+                    - 255
+```
+
+Don't get too overwhelmed. This is a crosshair preset chooser. It defines two crosshairs, `Default` and `Alternate`. 
+
+The `Default` crosshair has no outline, a size of 5, is a static style, has a thickness of 1, and a gap of three.
+
+The `Alternate` crosshair has all of these settings (which it gets from `Default`, as evidenced by the `inherit` line), but its color is different: pink instead of cyan.
+
+Try going through steps 5 and 6 again and seeing what happens. You should now be able to switch between these two crosshairs.
+
+Then try modifying the settings like `drawoutline` or `size`. In this way, you can change the look of your crosshair. For more in-depth examples, take a look [here](https://git.io/fhhb1).
+
+Evidently, this is a very powerful and concise language for manking menus.
+
+# 8. Next Steps
+
+As you may know, `csgo-menu-maker` also allows customization of things like HUDs, viewmodels, and autobuys. For examples of these, take a look at the `templates` folder in the [example repository.](https://git.io/fhhbH)

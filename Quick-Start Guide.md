@@ -26,7 +26,7 @@ No, this won't get you VAC banned, and it only works on servers that you control
 
 **Time Required: 15-25 mins**
 
-Ah, you came to the right place. Follow the [installation guide](https://git.io/fhh5O), and head over to the [Mini Tutorial](Mini Tutorial) section.
+Ah, you came to the right place. Follow the [installation guide](https://git.io/fhh5O), and head over to the [Mini Tutorial](https://git.io/fhj0U) section.
 
 *You Will Learn*:
 - How to use `csgo-menu-maker` at the command-line in a simple way

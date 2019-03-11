@@ -114,7 +114,11 @@ You should see a menu like this pop up in the console.
 
 If that shows up, you've done everything correctly. Press and hold <kbd>Alt</kbd> and use <kbd>Left</kbd> and <kbd>Right</kbd> to toggle the setting.
 
-# 7. More config
+# 7. Using the menu
+
+To enable the menu keys, press ALT. The menu may not show up when you press alt, but it is still there. Use the arrow keys to navigate.
+
+# 8. More config
 
 So, you're able to toggle the `net_graph` setting. That's sort of cool, I guess. But you probably came here because you wanted to know how to switch crosshairs, huds, and viewmodels. Let's do that.
 
@@ -155,6 +159,6 @@ Then try modifying the settings like `drawoutline` or `size`. In this way, you c
 
 Evidently, this is a very powerful and concise language for manking menus.
 
-# 8. Next Steps
+# 9. Next Steps
 
 As you may know, `csgo-menu-maker` also allows customization of things like HUDs, viewmodels, and autobuys. For examples of these, take a look at the `templates` folder in the [example repository.](https://git.io/fhhbH)

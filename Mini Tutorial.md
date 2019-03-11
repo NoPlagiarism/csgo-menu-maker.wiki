@@ -116,7 +116,7 @@ If that shows up, you've done everything correctly. Press and hold <kbd>Alt</kbd
 
 # 7. Using the menu
 
-To enable the menu keys, press ALT. The menu may not show up when you press alt, but it is still there. Use the arrow keys to navigate.
+To enable the menu keys, press <kbd>ALT</kbd>. The menu may not show up when you press alt, but it is still there. Use the arrow keys to navigate.
 
 # 8. More config
 

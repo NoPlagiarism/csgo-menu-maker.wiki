@@ -6,6 +6,14 @@ To start, press <kbd>Alt</kbd>. Note that the menu may not open when you press i
 
 See the [Quick-Start Guide.](https://git.io/fhj0L)
 
+## Will I get VAC banned for this?
+
+No. Everything is console commands, which are NOT VAC bannable.
+
+## Will these work in competitive?
+
+Yes, although every cheat command will not work. Everything else will work as intended, and cheats will silently fail.
+
 ## Where can I find examples?
 
 Check the example repository's [templates section.](https://git.io/fhhbH)
